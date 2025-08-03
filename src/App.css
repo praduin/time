@@ -1,0 +1,22 @@
+.appname h1{
+ font-weight: 600;
+ font-size : 75px 
+ 
+
+}
+.appname{
+  text-align: center;
+  margin:7px 7px ; 
+}
+.heading{
+  margin :19px ; 
+  text-align: center;
+}
+.heading h3 {
+  font-size: 29px ; 
+  color:#000000; 
+}
+.time{
+  text-align :center; 
+  margin:40px ; 
+}
